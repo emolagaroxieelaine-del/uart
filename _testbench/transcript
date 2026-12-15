@@ -1,0 +1,142 @@
+vsim work.tb_baud_gen
+# vsim work.tb_baud_gen 
+# Start time: 13:31:00 on Dec 15,2026
+# Loading sv_std.std
+# Loading work.tb_baud_gen
+# Loading work.baud_gen
+add wave -position end  sim:/tb_baud_gen/clk
+add wave -position end  sim:/tb_baud_gen/clk_count
+add wave -position end  sim:/tb_baud_gen/rst_n
+add wave -position end  sim:/tb_baud_gen/tick
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: pc  Hostname: DESKTOP-56BALJV  ProcessID: 17732
+#           Attempting to use alternate WLF file "./wlfttrcn5j".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlfttrcn5j
+run
+restart
+run
+quit -sim
+# End time: 13:40:38 on Dec 15,2026, Elapsed time: 0:09:38
+# Errors: 0, Warnings: 2
+# Compile of tb_baud_gen.sv was successful.
+# Compile of baud_gen.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.tb_baud_gen
+# vsim work.tb_baud_gen 
+# Start time: 13:41:02 on Dec 15,2026
+# Loading sv_std.std
+# Loading work.tb_baud_gen
+# Loading work.baud_gen
+add wave -position end  sim:/tb_baud_gen/clk
+add wave -position end  sim:/tb_baud_gen/clk_count
+add wave -position end  sim:/tb_baud_gen/rst_n
+add wave -position end  sim:/tb_baud_gen/tick
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: pc  Hostname: DESKTOP-56BALJV  ProcessID: 17732
+#           Attempting to use alternate WLF file "./wlftczkegg".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftczkegg
+run
+run
+run
+# Tick at 590 ns, 27 clock cycles
+restart
+run
+# Tick at 590 ns, 27 clock cycles
+restart
+run
+quit -sim
+# End time: 13:45:26 on Dec 15,2026, Elapsed time: 0:04:24
+# Errors: 0, Warnings: 2
+# Compile of tb_baud_gen.sv was successful.
+# Compile of baud_gen.sv was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.tb_baud_gen
+# vsim work.tb_baud_gen 
+# Start time: 13:45:49 on Dec 15,2026
+# Loading sv_std.std
+# Loading work.tb_baud_gen
+# Loading work.baud_gen
+add wave -position end  sim:/tb_baud_gen/clk
+add wave -position end  sim:/tb_baud_gen/clk_count
+add wave -position end  sim:/tb_baud_gen/rst_n
+add wave -position end  sim:/tb_baud_gen/tick
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: pc  Hostname: DESKTOP-56BALJV  ProcessID: 17732
+#           Attempting to use alternate WLF file "./wlft26e92w".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft26e92w
+run
+run
+# Tick at 590000 ns, 27 clock cycles
+# Tick at 1130000 ns, 26 clock cycles
+# Tick at 1670000 ns, 26 clock cycles
+# Tick at 2210000 ns, 26 clock cycles
+# Tick at 2750000 ns, 26 clock cycles
+# Tick at 3290000 ns, 26 clock cycles
+# Tick at 3830000 ns, 26 clock cycles
+# Tick at 4370000 ns, 26 clock cycles
+# Tick at 4910000 ns, 26 clock cycles
+# Tick at 5450000 ns, 26 clock cycles
+# Tick at 5990000 ns, 26 clock cycles
+# Tick at 6530000 ns, 26 clock cycles
+# Tick at 7070000 ns, 26 clock cycles
+# Tick at 7610000 ns, 26 clock cycles
+# Tick at 8150000 ns, 26 clock cycles
+# Tick at 8690000 ns, 26 clock cycles
+# Tick at 9230000 ns, 26 clock cycles
+# Tick at 9770000 ns, 26 clock cycles
+quit -sim
+# End time: 16:57:32 on Dec 15,2026, Elapsed time: 3:11:43
+# Errors: 0, Warnings: 2
+# Compile of tb_baud_gen.sv was successful.
+# Compile of baud_gen.sv was successful.
+# Compile of tb_uart_tx.sv failed with 1 errors.
+# 3 compiles, 1 failed with 1 error.
+# Compile of tb_baud_gen.sv was successful.
+# Compile of baud_gen.sv was successful.
+# Compile of tb_uart_tx.sv failed with 1 errors.
+# 3 compiles, 1 failed with 1 error.
+# Compile of tb_baud_gen.sv was successful.
+# Compile of baud_gen.sv was successful.
+# Compile of tb_uart_tx.sv was successful.
+# 3 compiles, 0 failed with no errors.
+# Compile of tb_baud_gen.sv was successful.
+# Compile of baud_gen.sv was successful.
+# Compile of tb_uart_tx.sv was successful.
+# Compile of uart_tx.sv was successful.
+# 4 compiles, 0 failed with no errors.
+vsim work.tb_uart_tx
+# vsim work.tb_uart_tx 
+# Start time: 17:01:00 on Dec 15,2026
+# Loading sv_std.std
+# Loading work.tb_uart_tx
+# Loading work.uart_tx
+# Loading work.baud_gen
+add wave -position end  sim:/tb_uart_tx/BIT_TIME
+add wave -position end  sim:/tb_uart_tx/clk
+add wave -position end  sim:/tb_uart_tx/data_list
+add wave -position end  sim:/tb_uart_tx/rst_n
+add wave -position end  sim:/tb_uart_tx/rx_byte
+add wave -position end  sim:/tb_uart_tx/tx_busy
+add wave -position end  sim:/tb_uart_tx/tx_data
+add wave -position end  sim:/tb_uart_tx/tx_line
+add wave -position end  sim:/tb_uart_tx/tx_start
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: pc  Hostname: DESKTOP-56BALJV  ProcessID: 17732
+#           Attempting to use alternate WLF file "./wlftvjax4y".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftvjax4y
+run
+ run all
+# Invalid time value: all
+run -all
+# Byte 1: tx_data = 0x41 65
+# Byte 2: tx_data = 0x55 85
+# Byte 3: tx_data = 0xa5165
+# Byte 4: tx_data = 0x00  0
+# Byte 5: tx_data = 0xff255
+# ** Note: $stop    : C:/Users/pc/Documents/Arduino/uart/_testbench/tb_uart_tx.sv(61)
+#    Time: 442730 ns  Iteration: 0  Instance: /tb_uart_tx
+# Break in Module tb_uart_tx at C:/Users/pc/Documents/Arduino/uart/_testbench/tb_uart_tx.sv line 61

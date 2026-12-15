@@ -1,0 +1,106 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/pc/Documents/EMOLAGA
+vbaud_gen
+Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z1 !s110 1797325240
+!i10b 1
+!s100 :8KSZbbKIMaJSW=oZFD871
+Im8dmRgjjHgkZk4NV12lgM3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+!s105 baud_gen_sv_unit
+S1
+Z3 dC:/Users/pc/Documents/Arduino/uart/_testbench
+w1797313219
+8C:/Users/pc/Documents/Arduino/uart/baud_gen.sv
+FC:/Users/pc/Documents/Arduino/uart/baud_gen.sv
+L0 17
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1797325239.000000
+!s107 C:/Users/pc/Documents/Arduino/uart/baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/pc/Documents/Arduino/uart/baud_gen.sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+vtb_baud_gen
+R0
+!s110 1797325239
+!i10b 1
+!s100 l7HKefU7`]VZ9zZNK[:F73
+IaAn0>C5AOjZDRkgQdQGN73
+R2
+!s105 tb_baud_gen_sv_unit
+S1
+R3
+w1797313776
+8C:/Users/pc/Documents/Arduino/uart/_testbench/tb_baud_gen.sv
+FC:/Users/pc/Documents/Arduino/uart/_testbench/tb_baud_gen.sv
+L0 4
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/pc/Documents/Arduino/uart/_testbench/tb_baud_gen.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/pc/Documents/Arduino/uart/_testbench/tb_baud_gen.sv|
+!i113 1
+R6
+R7
+vtb_uart_tx
+R0
+R1
+!i10b 1
+!s100 2A9MLlN0BF0LX<hIC99R21
+I?D:jGCc4H^1]7g7@N0<eI3
+R2
+!s105 tb_uart_tx_sv_unit
+S1
+R3
+w1797325205
+8C:/Users/pc/Documents/Arduino/uart/_testbench/tb_uart_tx.sv
+FC:/Users/pc/Documents/Arduino/uart/_testbench/tb_uart_tx.sv
+L0 4
+R4
+r1
+!s85 0
+31
+Z8 !s108 1797325240.000000
+!s107 C:/Users/pc/Documents/Arduino/uart/_testbench/tb_uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/pc/Documents/Arduino/uart/_testbench/tb_uart_tx.sv|
+!i113 1
+R6
+R7
+vuart_tx
+R0
+R1
+!i10b 1
+!s100 noK3lfD<a4QZ1`a5cg8km1
+ILe3ne:gXzbznEEe1=M[_50
+R2
+!s105 uart_tx_sv_unit
+S1
+R3
+w1797319171
+8C:/Users/pc/Documents/Arduino/uart/uart_tx.sv
+FC:/Users/pc/Documents/Arduino/uart/uart_tx.sv
+L0 14
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:/Users/pc/Documents/Arduino/uart/uart_tx.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|C:/Users/pc/Documents/Arduino/uart/uart_tx.sv|
+!i113 1
+R6
+R7

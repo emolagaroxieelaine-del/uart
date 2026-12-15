@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at baud_gen.sv(32): always construct contains both blocking and non-blocking assignments File: C:/Users/pc/Documents/Arduino/uart/baud_gen.sv Line: 32
